@@ -1,0 +1,4 @@
+Three syntax shortcuts to explain
+1. Remove the function keyword: function calculateAmount(...) becomes const calculateAmount = (...) =>.
+2. One parameter can omit parentheses: quantity => quantity * 2. With zero or multiple parameters, we can use parentheses.
+3. One expression can omit braces and return: (price, quantity) => price * quantity. With multiple statements, we can use {} and write return when needed.
